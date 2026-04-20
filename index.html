@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SKYLINE CONSULTING</title>
+    <link rel="stylesheet" href="public/css/output.css">
+
+<!--     
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"> -->
+
+    <!-- Fontawesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body class="font-inter bg-gray-50">
+
+    <!-- header: lg -->
+    <header class="hidden min-[1000px]:block w-full h-16 border-white-col/20 bg-pri-col top-0 z-50 pl-16 pr-40  border-b">
+        <div class="container h-full flex justify-between items-center">
+            <div class="flex gap-2 items-center">
+                <span class="bg-sec-col text-white-col py-1 px-2 rounded-md">
+                    <i class="fa-solid fa-bolt text-white-col"></i>
+                </span>
+                <h1 class="text-white-col font-bold">Skyline Consulting</h1>
+            </div>
+
+            <nav>
+                <ul class="flex gap-8">
+                    <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">home</a></li>
+                    <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">about</a></li>
+                    <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">services</a></li>
+                    <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- header: sm -->
+    <header class="w-full h-16 border-b border-white-col/20 min-[1000px]:hidden sticky top-0 bg-pri-col z-50">
+        <div class="w-full h-full flex justify-between items-center px-4 relative ">
+            <div class="flex gap-2 items-center ">
+                <span class="bg-sec-col text-white-col py-1 px-2 rounded-md">
+                    <i class="fa-solid fa-bolt text-white-col"></i>
+                </span>
+                <h1 class="text-white-col font-bold">Skyline Consulting</h1>
+            </div>
+
+            <div class="">
+                <button class="border border-white/50 py-[0.2rem] px-[0.3rem] rounded">
+                    <i class="fa-solid fa-bars text-white-col/70 text-xl"></i>
+                </button>
+
+                <nav class="absolute left-0 w-[60%] max-w-[15rem] px-4 py-8 top-full bg-gray-400/70 hidden">
+                    <ul class="flex flex-col gap-4">
+                        <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">home</a></li>
+                        <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">about</a></li>
+                        <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">services</a></li>
+                        <li><a href="#" class="text-white-col capitalize hover:text-blue-500 duration-100">contact</a></li>
+                    </ul>
+                </nav>
+          </div>  
+        </div>
+    </header>
+
+
+
+<!-- Hero -->
+    <section class= " bg-blue-700/85 flex flex-col md:flex-row gap-8 py-10 min-h-[calc(100vh-4rem)]">
+        <div class=" pl-16 flex flex-col justify-center gap-6">
+            <h2 class="text-white capitalize font-extrabold text-3xl min-[400px]:text-4xl lg:text-5xl">
+                Building Better Business Solutions
+            </h2>
+
+            <p class="text-white-col text-sm lg:text-base leading-7">
+                Transform your business with our expert consulting services. We deliver strategic insights and innovative solutions that drive growth and success.
+            </p>
+
+            <div class="  flex flex-col min-[500px]:flex-row md:flex-col lg:flex-row gap-3">
+              
+                <a href="#" class="bg-yellow-500 text-white py-2 px-6 capitalize cursor-pointer font-medium rounded-md md:py-2.5 text-center transition hover:brightness-105 duration-200 ease-in-out">Get Started 
+                <span><i class="fa-solid fa-bolt text-white-col/70 text-xl"></i></span></a>
+                
+              
+                <a href="#" class="border border-white text-white py-2 px-6 capitalize cursor-pointer font-medium rounded-md md:py-2.5 text-center hover:border-sec-col duration-200">learn more</a>
+            </div>
+        </div>
+
+        <div class="min-[500px]:max-h-[25rem] overflow-hidden">
+            <img 
+                src="./skyline building.jpg" 
+                alt="skyline of consulting office"
+                class=" w-180 h-100 border border-white/5 object-cover rounded-xl">
+        </div>
+    </section>
+
+
+
+<!-- Our services -->
+    <section class="w-full bg-gray-300 py-16">
+        <div class=" flex flex-col items-center gap-12">
+            <div class="w-full flex flex-col items-center gap-4">
+                <h2 class="text-white-col capitalize font-bold text-2xl sm:text-3xl md:4xl">our services</h2>
+                <p class="text-white-col/90 text-sm text-center sm:text-base max-w-[32rem]">
+                    We provide comprehensive consulting solutions tailored to your business needs
+                </p>
+            </div>
+
+            <div class=" container flex flex-col md:flex-row md:justify-center gap-8">
+                <div class="  bg-white/30 rounded-xl text-base/8 box-border w-[33.3%] py-8 px-4 shadow-lg shadow-gray-500/50 flex flex-col gap-4">
+                    <span class="bg-yellow-400/30 w-10 h-10 flex justify-center items-center rounded-md">
+                        <i class="fa-solid fa-chart-line"></i></i>
+                    </span>
+
+                    <h3 class="text-white-col font-bold capitalize">Business Strategy</h3>
+
+                    <p class="text-white-col/80">
+                        Custom websites and web applications built with modern technologies for optimal performance.
+                    </p>
+                </div>
+
+                <div class=" bg-white/30 rounded-xl text-base/8 box-border w-[33.3%] py-8 px-4 shadow-lg shadow-gray-500/50 flex flex-col gap-4">
+                    <span class="bg-green-400 w-10 h-10 flex justify-center items-center rounded-md">
+                        <i class="fa-solid fa-magnifying-glass"></i></i>
+                    </span>
+
+
+
+                    <h3 class="text-white-col font-bold capitalize">Market Research</h3>
+
+                    <p class="text-white-col/80">
+                        Native and cross-platform mobile applications that deliver exceptional user experiences.
+                    </p>
+                </div>
+
+                <div class=" bg-white/30 rounded-xl text-base/8 box-border w-[33.3%] py-8 px-4 shadow-lg shadow-gray-500/50 flex flex-col gap-4">
+                    <span class="bg-purple-500 w-10 h-10 flex justify-center items-center rounded-md">
+                        <i class="fa-solid fa-calculator"></i></i>
+                    </span>
+                    
+                    <h3 class="text-white-col font-bold capitalize">Financial Consulting</h3>
+
+                    <p class="text-white-col/80">
+                        Strategic marketing campaigns that boost your online presence and drive conversions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+</body>
+
+</html>
